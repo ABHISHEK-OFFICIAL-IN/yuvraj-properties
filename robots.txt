@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /.netlify/
+Disallow: /admin/
+
+Sitemap: https://yuvrajproperties.netlify.app/sitemap.xml
